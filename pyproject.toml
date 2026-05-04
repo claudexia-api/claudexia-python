@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claudexia"
+version = "0.1.0"
+description = "Claudexia Python SDK — drop-in for anthropic and openai packages, pointed at api.claudexia.tech. Pay per token, no Anthropic account, no VPN."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+  { name = "Claudexia", email = "support@claudexia.tech" },
+]
+keywords = [
+  "claude",
+  "anthropic",
+  "openai",
+  "ai",
+  "llm",
+  "api",
+  "claudexia",
+  "gateway",
+  "sdk",
+  "claude-api",
+  "anthropic-alternative",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "anthropic>=0.40.0",
+  "openai>=1.50.0",
+]
+
+[project.urls]
+Homepage = "https://claudexia.tech"
+Documentation = "https://claudexia.tech/blog"
+Repository = "https://github.com/claudexia-api/claudexia-python"
+Issues = "https://github.com/claudexia-api/claudexia-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/claudexia"]
